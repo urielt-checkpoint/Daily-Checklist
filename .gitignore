@@ -1,0 +1,6 @@
+.certs/
+.playwright-mcp/
+temp/
+
+*.log
+*.tmp
